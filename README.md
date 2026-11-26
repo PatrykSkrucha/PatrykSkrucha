@@ -35,6 +35,7 @@ while (alive)
 <details>
 <summary><b>More from the 42 curriculum</b></summary>
 
+- [**FdF**](https://github.com/PatrykSkrucha/fdf) – 3D wireframe renderer: isometric projection and Bresenham lines from a height map (MLX42)
 - [**cub3d**](https://github.com/PatrykSkrucha/cub3d) – scene/map parser and validator for a raycasting engine (MLX42)
 - [**netpractice**](https://github.com/PatrykSkrucha/netpractice) – TCP/IP addressing and subnetting exercises
 - [**get_next_line**](https://github.com/PatrykSkrucha/get_next_line) – read a file line by line, any buffer size, many fds

@@ -9,10 +9,23 @@ while (alive)
     learn(build(something_new));
 ```
 
+### 🌡️ Now building: [stm32-weather-station](https://github.com/PatrykSkrucha/stm32-weather-station)
+
+A **bare-metal weather station** in C on an STM32F401RE (ARM Cortex-M4), with no HAL and no CMSIS, only registers and the reference manual. It reads the temperature from a BME280 sensor and shows it live on an OLED display.
+
+- **Boot from scratch:** my own linker script, vector table and startup code
+- **I2C driver at register level:** polling with timeouts and bus error handling, shared by the sensor and the display
+- **BME280 sensor:** calibration readout and fixed-point temperature compensation
+- **SSD1306 OLED:** text drawn into a framebuffer and sent over I2C
+- **Interrupts and debugging:** button on EXTI, HardFaults traced in GDB from the stacked PC
+
+**Next:** Wi-Fi/MQTT through an ESP32 connected over UART.
+
 ### 🛠️ Tech I work with
 
 ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
 ![Assembly](https://img.shields.io/badge/x86--64_Assembly-555555?style=flat&logo=intel&logoColor=white)
+![STM32](https://img.shields.io/badge/STM32-03234B?style=flat&logo=stmicroelectronics&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)

@@ -17,6 +17,7 @@ A **bare-metal weather station** in C on an STM32F401RE (ARM Cortex-M4), with no
 - **I2C driver at register level:** polling with timeouts and bus error handling, shared by the sensor and the display
 - **BME280 sensor:** calibration readout and fixed-point temperature compensation
 - **SSD1306 OLED:** text drawn into a framebuffer and sent over I2C
+- **SysTick time base:** 1 ms tick and a non-blocking main loop
 - **Interrupts and debugging:** button on EXTI, HardFaults traced in GDB from the stacked PC
 
 **Next:** Wi-Fi/MQTT through an ESP32 connected over UART.
